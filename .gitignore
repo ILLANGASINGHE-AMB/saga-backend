@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.sqlite
+*.db
+
+# Envs & local settings
+.env
+.venv/
+venv/
+.env.local
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+
+# Build
+dist/
+build/
